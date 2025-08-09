@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<application version="7" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/application_7.xsd">
+  <display-name>B2203556_NTPTUD_MDB</display-name>
+  <module>
+    <web>
+      <web-uri>B2203556_NTPTUD_MDB-war.war</web-uri>
+      <context-root>/MDB</context-root>
+    </web>
+  </module>
+  <module>
+    <ejb>B2203556_NTPTUD_MDB-ejb.jar</ejb>
+  </module>
+</application>
